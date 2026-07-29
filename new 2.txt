@@ -1,0 +1,159 @@
+For June, your goal should be to build a solid Core Java foundation. Since you work during the day, aim for 1.5–2 hours on weekdays and 3–4 hours on weekends.
+
+Week 1: Java Fundamentals
+
+Learn:
+
+JDK, JRE, JVM
+Variables and Data Types
+Operators
+Control Statements (if, switch, loops)
+Methods
+
+Practice:
+
+Print patterns
+Reverse a number
+Check palindrome
+Find largest of 3 numbers
+
+Week 2: OOP Concepts
+
+Learn:
+
+Classes and Objects
+Constructors
+Inheritance
+Polymorphism
+Encapsulation
+Abstraction
+Interfaces
+
+Practice:
+
+Employee class
+Bank Account class
+Vehicle inheritance example
+Week 3: Strings and Collections
+
+Learn:
+
+String, StringBuilder, StringBuffer
+ArrayList
+LinkedList
+HashSet
+HashMap
+
+Practice:
+
+Count character occurrences
+Remove duplicates from a list
+Find frequency of words
+Sort collections
+Week 4: Exceptions and Java 8
+
+Learn:
+
+Exception Handling
+Custom Exceptions
+Lambda Expressions
+Functional Interfaces
+Stream API basics
+
+Practice:
+
+Handle file-not-found exceptions
+Filter employee records using Streams
+Sort employee lists using Lambda
+Daily Schedule Example
+
+7:30 PM – 8:15 PM
+
+Watch course videos
+
+8:15 PM – 9:00 PM
+
+Write and run code yourself
+
+9:00 PM – 9:15 PM
+
+Review notes
+By End of June You Should Be Able To:
+
+✅ Explain OOP concepts confidently
+
+✅ Use ArrayList, HashMap, HashSet
+
+✅ Write Java 8 Stream examples
+
+✅ Handle exceptions
+
+✅ Solve basic coding questions without help
+
+Important for Interviews
+
+Don't just watch videos. Write code for every topic. For example, after learning HashMap, create a small program using it. Interviewers care more about whether you can use Java than whether you've completed a course.
+
+Since you're targeting September, I would prioritize:
+
+Core Java (June)
+SQL + Java 8 + Collections revision (July)
+Spring Boot (August)
+Interviews and applications (September)
+
+
+
+For Week 1 (Java Fundamentals), I recommend this approach:
+
+Option 1: Telusko (Best for working professionals)
+
+Java Tutorial for Beginners 2023 by Naveen Reddy covers:
+
+JDK, JRE, JVM
+Variables
+Data Types
+Operators
+If-Else
+Loops
+Methods
+
+You can access it through:
+
+Telusko Java Tutorial for Beginners
+Option 2: Telugu + English
+
+If you're more comfortable with Telugu explanations:
+
+HYR Tutorials Core Java Telugu Playlist
+Your Week 1 Plan (7 Days)
+Day	Topics
+1	JDK, JRE, JVM, First Java Program
+2	Variables and Data Types
+3	Operators
+4	if, if-else, switch
+5	for, while, do-while
+6	Methods and Method Overloading
+7	Practice + Revision
+Coding Practice (Very Important)
+
+After each topic, write at least 3–5 programs:
+
+Palindrome number
+Reverse a string
+Prime number check
+Factorial
+Fibonacci series
+Largest of three numbers
+
+For your September target, don't spend more than 10–12 days on Java basics. Move quickly to:
+
+Core Java fundamentals
+OOP concepts
+Collections
+Java 8 (Streams, Lambda)
+Spring Boot
+
+These are the topics most commonly asked in Java backend interviews.
+
+If you want, I can also 
+create a day-by-day June study plan tailored to your office schedule (9–2 and 4–7).
