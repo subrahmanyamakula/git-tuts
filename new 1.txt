@@ -1,0 +1,51 @@
+June
+
+Core Java
+OOP concepts
+Classes, Objects, Inheritance, Polymorphism
+Collections (List, Set, Map)
+Exception Handling
+String handling
+Java 8 Features (Lambda, Stream API)
+Basic Multithreading
+
+Daily: 1.5–2 hours on weekdays, 3–4 hours on weekends.
+
+July
+
+Advanced Java + Database
+
+JDBC
+SQL joins, subqueries, indexes
+Design patterns (Singleton, Factory)
+Generics
+Memory management and Garbage Collection
+
+August
+
+Spring Boot
+REST APIs
+Dependency Injection
+Spring Data JPA
+CRUD operations
+Build a small Employee Management project
+September
+
+Interview Preparation
+
+Java interview questions
+Spring Boot interview questions
+SQL coding questions
+Resume updates
+Mock interviews
+
+Since you already work with production support and L3 activities, interviewers will value your real-world experience. The biggest gap to close is Core Java and Spring Boot.
+
+A realistic goal by September is:
+
+Strong Core Java
+Basic-to-intermediate Spring Boot
+Good SQL
+One project on your resume
+
+That should make you competitive for many Java backend developer roles
